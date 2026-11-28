@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+target/
+*.jar
+!**/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Env & logs
+.env
+*.log
+logs/
+*.err
+backend.started
+
+# Local runtime (bundled JDK / DB data)
+jdk-21.0.13+9/
+jdk21.zip
+mysql-data/
+
+# OS
+.DS_Store
+Thumbs.db
